@@ -2,7 +2,8 @@
 
 Commands are sent as a string in csv format with semi-colon (`;`) delimiters.
 Each command starts by a command name, a number of parameters separated by semi-colons, and ends with a newline.
-A reference implementation of a renderer can be found in `samples/RenderingSample.cpp`, `include/OpenCVRenderer.h` and `include/OpenCVRenderer.inl`.
+
+Undocumented parameters at the end of the line should be ignored.
 
 #### Example
 ```
@@ -202,6 +203,59 @@ The red cross is the text location.
   </tr>
   <tr>
     <td></td>
+    <td>int32</td>
+    <td>int32</td>
+    <td>int32</td>
+    <td>uint8</td>
+    <td>uint8<br></td>
+    <td>uint8</td>
+    <td>uint8</td>
+    <td>int32</td>
+  </tr>
+</table>
+
+## Ellipse
+
+<table>
+  <tr>
+    <th>0</th>
+    <th>1</th>
+    <th>2</th>
+    <th>3</th>
+    <th>4</th>
+    <th>5</th>
+    <th>6</th>
+    <th>7</th>
+    <th>8</th>
+    <th>9</th>
+    <th>10</th>
+  </tr>
+  <tr>
+    <td>"ellipse"</td>
+    <td>x1</td>
+    <td>y1</td>
+    <td>radiusX</td>
+    <td>radiusY</td>
+    <td>rotation</td>
+    <td>colorR</td>
+    <td>colorG</td>
+    <td>colorB</td>
+    <td>colorA</td>
+    <td>thickness</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td colspan="2">Coordinates of center</td>
+    <td>Radius of the ellipse - axis X</td>
+    <td>Radius of the ellipse - axis Y</td>
+    <td>Rotation of the ellipse</td>
+    <td colspan="4">Color</td>
+    <td>Border thickness in pixels or -1 for a filled circle</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>int32</td>
+    <td>int32</td>
     <td>int32</td>
     <td>int32</td>
     <td>int32</td>
