@@ -248,7 +248,7 @@ The red cross is the text location.
     <td colspan="2">Coordinates of center</td>
     <td>Radius of the ellipse - axis X</td>
     <td>Radius of the ellipse - axis Y</td>
-    <td>Rotation of the ellipse</td>
+    <td>Rotation of the ellipse in radians</td>
     <td colspan="4">Color</td>
     <td>Border thickness in pixels or -1 for a filled circle</td>
   </tr>
@@ -258,7 +258,7 @@ The red cross is the text location.
     <td>int32</td>
     <td>int32</td>
     <td>int32</td>
-    <td>int32</td>
+    <td>float</td>
     <td>uint8</td>
     <td>uint8<br></td>
     <td>uint8</td>
