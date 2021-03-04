@@ -114,9 +114,7 @@ Ticknesses are in pixels. A value of -1 means the shape should be filled, when r
 </table>
 
 ## Text
-
-Text should be drawn in white with a black outline.
-
+If possible, draw text with an outline to increase contrast.
 <table>
   <tr>
     <th>0</th>
