@@ -267,3 +267,58 @@ The red cross is the text location.
 
 ## Rectangle
 <table><tr><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr><tr><td>"rectangle"</td><td>x</td><td>y</td><td>width</td><td>height</td><td>colorR</td><td>colorG</td><td>colorB</td><td>colorA</td><td>thickness</td></tr><tr><td></td><td colspan="2">Coordinates of top-left corner</td><td><br></td><td></td><td colspan="4">Color</td><td>Border thickness in pixels or -1 for a filled rectangle</td></tr><tr><td></td><td>int32</td><td>int32</td><td>int32</td><td>int32</td><td>uint8<br></td><td>uint8</td><td>uint8</td><td>uint8</td><td>int32</td></tr></table>
+
+## Triangle
+
+<table>
+  <tr>
+    <th>0</th>
+    <th>1</th>
+    <th>2</th>
+    <th>3</th>
+    <th>4</th>
+    <th>5</th>
+    <th>6</th>
+    <th>7</th>
+    <th>8</th>
+    <th>9</th>
+    <th>10</th>
+	<th>11</th>
+  </tr>
+  <tr>
+    <td>"triangle"</td>
+    <td>x1</td>
+    <td>y1</td>
+    <td>x2</td>
+    <td>y2</td>
+    <td>x3</td>
+    <td>y3</td>
+    <td>colorR</td>
+    <td>colorG</td>
+    <td>colorB</td>
+    <td>colorA</td>
+    <td>thickness</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td colspan="2">Point 1</td>
+    <td colspan="2">Point 2</td>
+    <td colspan="2">Point 3</td>
+    <td colspan="4">Color</td>
+    <td>Border thickness in pixels or -1 for a filled triangle</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>int32</td>
+    <td>int32</td>
+    <td>int32</td>
+    <td>int32</td>
+    <td>int32</td>
+    <td>int32</td>
+    <td>uint8</td>
+    <td>uint8</td>
+    <td>uint8</td>
+    <td>uint8</td>
+    <td>int32</td>
+  </tr>
+</table>
